@@ -1,6 +1,31 @@
 # BoJangles
 
-## Latest stable release — BoJangles 0.2.0
+## Latest stable release — BoJangles 0.2.2
+
+**[Download BoJangles 0.2.2](https://github.com/EndUserOnly/BoJangles/releases/tag/v0.2.2)** — released November 29, 2026 for Ubuntu 24.04-compatible Linux amd64.
+
+- [Linux x86_64 archive](https://github.com/EndUserOnly/BoJangles/releases/download/v0.2.2/BoJangles-0.2.2-linux-x86_64.tar.gz)
+- [Debian package](https://github.com/EndUserOnly/BoJangles/releases/download/v0.2.2/bojangles_0.2.2-1_amd64.deb)
+- [Matching application and engine source](https://github.com/EndUserOnly/BoJangles/releases/download/v0.2.2/BoJangles-0.2.2-1-source.tar.gz)
+- [SHA-256 checksums](https://github.com/EndUserOnly/BoJangles/releases/download/v0.2.2/SHA256SUMS) · [Debian checksum](https://github.com/EndUserOnly/BoJangles/releases/download/v0.2.2/DEB-0.2.2-1-SHA256SUMS.txt) · [Certification](https://github.com/EndUserOnly/BoJangles/releases/download/v0.2.2/RELEASE-CERTIFICATION-0.2.2.json)
+
+Verify the Debian package, then install it from the download directory:
+
+```sh
+sudo apt install ./bojangles_0.2.2-1_amd64.deb
+/usr/bin/bojangles open
+```
+
+The signed `apt-stable` repository has been withdrawn. If configured, remove its source entry and refresh APT:
+
+```sh
+sudo rm /etc/apt/sources.list.d/bojangles.list
+sudo apt update
+```
+
+A replacement signed APT repository is not included.
+
+## Previous release — BoJangles 0.2.0
 
 **[Download BoJangles 0.2.0](https://github.com/EndUserOnly/BoJangles/releases/tag/v0.2.0)** — published November 9, 2026 for Ubuntu 24.04-compatible Linux x86_64. Build: `public-release-20261109-update-choices-local`. Includes the redesigned Media Center, qualified recording work and date-free signed update release choices with the newest release prominently Recommended.
 
